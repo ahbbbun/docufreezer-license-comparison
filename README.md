@@ -1,0 +1,1 @@
+# docufreezer-license-comparison
